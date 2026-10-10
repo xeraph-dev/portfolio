@@ -56,7 +56,7 @@
             <p class="location">{{.Info.Location}}</p>
             <ul class="links">
                 {{range .Info.Links}}
-                    <li><a href="{{.URL}}" rel="me">{{.Label}}</a></li>
+                    <li><a href="{{.URL}}" rel="me" target="_blank">{{.Label}}</a></li>
                 {{end}}
                 <li>
                     <a
@@ -108,7 +108,7 @@
                 <ul>
                     {{range .Projects.Data}}
                         <li>
-                            <a href="{{.Link.URL}}">{{.Name}}</a> {{.Description}}
+                            <a href="{{.Link.URL}}" target="_blank">{{.Name}}</a> {{.Description}}
                         </li>
                     {{end}}
                 </ul>
