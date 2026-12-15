@@ -98,8 +98,9 @@
 
 % ---------- Education ----------
 \cvsection{<<tex .Educations.Title>>}
+<<$present := .Meta.UI.Present>>
 <<- range .Educations.Data>>
-\textbf{<<tex .Name>>}<<if .Status>> (<<tex .Status>>)<<end>>, <<tex .Institution>> \hfill {\small\color{muted}<<slice .StartDate.Month 0 3>> <<.StartDate.Year>>--Present}\par
+\textbf{<<tex .Name>>}<<if .Status>> (<<tex .Status>>)<<end>>, <<tex .Institution>> \hfill {\small\color{muted}<<slice .StartDate.Month 0 3>> <<.StartDate.Year>>--<<tex $present>>}\par
 <<- end>>
 
 % ---------- Skills ----------
